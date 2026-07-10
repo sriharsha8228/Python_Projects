@@ -37,8 +37,8 @@ def pytest_runtest_makereport(item, call):
 
 def pytest_html_results_table_header(cells):
     cells.insert(0, html.th("Case ID"))
-    cells.insert(2, html.th("Description"))
-    cells.insert(3, html.th("Verdict"))
+    cells.insert(3, html.th("Description"))
+    cells.insert(4, html.th("Verdict"))
 
 
 def pytest_html_results_table_row(report, cells):
@@ -49,10 +49,10 @@ def pytest_html_results_table_row(report, cells):
     cells.insert(0, case_cell)
 
     description = getattr(report, "description", "")
-    cells.insert(2, html.td(description or ""))
+    cells.insert(3, html.td(description or ""))
 
     verdict = getattr(report, "test_verdict", "")
-    cells.insert(3, html.td(verdict or ""))
+    cells.insert(4, html.td(verdict or ""))
 
 
 def pytest_html_results_summary(prefix, summary, postfix):

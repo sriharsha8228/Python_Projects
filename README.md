@@ -21,3 +21,9 @@ Run tests:
 ```bash
 pytest
 ```
+
+Generate a timestamped HTML report for each execution:
+
+```bash
+python generate_report.py
+```

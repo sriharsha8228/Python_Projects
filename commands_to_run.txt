@@ -1,0 +1,9 @@
+Executing tests :
+python generate_report.py
+
+
+ & "c:\Users\Sriharsha A\Projects\.venv\Scripts\python.exe" "c:/Users/Sriharsha A/Projects/my_python_project/generate_report.py"
+
+Commiting to github Master :
+Set-Location "c:\Users\Sriharsha A\Projects\my_python_project"; git status --short --branch
+Set-Location "c:\Users\Sriharsha A\Projects\my_python_project"; git add -A; git commit -m "Add more functions, tests, and HTML report enhancements"; git push origin master
