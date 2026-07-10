@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="1" time="0.053" timestamp="2026-07-10T17:44:56.681714+05:30" hostname="SRIHARSHA"><testcase classname="tests.test_greeter" name="test_greet" time="0.001"><failure message="AssertionError: assert 'Hello, Harsha!' == 'Hello, Harsha'&#10;  &#10;  #x1B[0m#x1B[91m- Hello, Harsha#x1B[39;49;00m#x1B[90m#x1B[39;49;00m&#10;  #x1B[92m+ Hello, Harsha!#x1B[39;49;00m#x1B[90m#x1B[39;49;00m&#10;  ?              +#x1B[90m#x1B[39;49;00m">def test_greet():
+&gt;       assert greet("Harsha") == "Hello, Harsha"
+E       AssertionError: assert 'Hello, Harsha!' == 'Hello, Harsha'
+E         
+E         #x1B[0m#x1B[91m- Hello, Harsha#x1B[39;49;00m#x1B[90m#x1B[39;49;00m
+E         #x1B[92m+ Hello, Harsha!#x1B[39;49;00m#x1B[90m#x1B[39;49;00m
+E         ?              +#x1B[90m#x1B[39;49;00m
+
+tests\test_greeter.py:13: AssertionError</failure></testcase></testsuite></testsuites>
